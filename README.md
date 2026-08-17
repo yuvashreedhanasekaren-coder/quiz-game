@@ -1,7 +1,3 @@
-ஆம் 🔥 GitHub repo correct-a create aayiduchu. **Ippo README add pannalaam.**
-
-GitHub-la **Add a README** click pannitu, கீழே இருக்கிற **full text-a ஒரே shot-la paste pannu**.
-
 # 🎯 Python Quiz Game
 
 A simple command-line **Quiz Game** built using **Python**.
